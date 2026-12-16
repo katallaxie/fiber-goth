@@ -1,6 +1,6 @@
 module github.com/katallaxie/fiber-goth/v3
 
-go 1.26.3
+go 1.27.4
 
 require (
 	github.com/coreos/go-oidc/v3 v3.22.0
