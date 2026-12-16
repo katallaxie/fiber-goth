@@ -13,7 +13,7 @@ tool (
 )
 
 require (
-	github.com/getkin/kin-openapi v0.153.0
+	github.com/getkin/kin-openapi v0.154.0
 	github.com/gofiber/fiber/v2 v2.52.16
 	github.com/gofiber/fiber/v3 v3.7.0
 	github.com/google/go-github/v56 v56.0.0
